@@ -1,0 +1,17 @@
+# Konfigurasi lokal & rahasia (jangan pernah di-commit!)
+api/config.local.php
+.env
+.env.*
+
+# File upload sementara (pertahankan .htaccess)
+uploads/sertifikat/*
+!uploads/sertifikat/.htaccess
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.bak
+.vscode/
+.idea/
