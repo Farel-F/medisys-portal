@@ -2,6 +2,11 @@
 
 > **Sistem Informasi Manajemen Aset, Kalibrasi, Pemeliharaan, & Penyusutan Alat Kesehatan** untuk **RS Cendikia** berbasis **PHP 8.2 (REST API + PDO)**, **MySQL 8 / MariaDB**, **Vanilla JavaScript**, dan **Docker**.
 
+### 🌐 Live Demo Web (Aktif 24/7 via GitHub Pages)
+👉 **Buka Aplikasi Langsung:** **[https://farel-f.github.io/medisys-portal/](https://farel-f.github.io/medisys-portal/)**
+
+*(Versi GitHub Pages menjalankan `index.html` secara langsung dalam **Mode Demo Interaktif** dengan data lengkap 4 peran, kamera Scan QR HTTPS, grafik SVG, penyusutan PMK 72/2023, dan export laporan — aktif 24/7 tanpa batas waktu. Untuk penyimpanan permanen ke database MySQL, jalankan dengan XAMPP atau Docker di bawah.)*
+
 ![Splash Screen Medisys Portal](screenshots/01_splash_pilih_peran.png)
 
 ---
